@@ -1,16 +1,37 @@
-## Hi there 👋
+## Curme Miller
 
-<!--
-**curme-miller/curme-miller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔍 Web Security
+- 🧩 Reverse Engineering Enthusiast
+- 🤖 AI Research Enthusiast
+- 🍎 macOS / ARM64
 
-Here are some ideas to get you started:
+### Security Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **CNVD-2026-49483** · `XWIKI-25857` · `6.3`
+
+### Tools & Technologies
+
+<p>
+  <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="40" title="Burp Suite" alt="Burp Suite">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="40" title="Wireshark" alt="Wireshark">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon64.png" width="40" title="Ghidra" alt="Ghidra">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kalilinux/557C94" width="40" title="Kali Linux" alt="Kali Linux">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="40" title="Metasploit" alt="Metasploit">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="40" title="Postman" alt="Postman">
+</p>
+
+<p>
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="40" title="Python" alt="Python">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/go/00ADD8" width="40" title="Go" alt="Go">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/222222/FFFFFF" width="40" title="Rust" alt="Rust">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" width="40" title="Docker" alt="Docker">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" width="40" title="Git" alt="Git">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/222222/FFFFFF" width="40" title="Ollama" alt="Ollama">
+</p>
+
+### GitHub Stats
+
+<p>
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=curme-miller&theme=github_dark" alt="GitHub Stats">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=curme-miller&theme=github_dark" alt="Top Languages">
+</p>
