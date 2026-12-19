@@ -10,6 +10,7 @@
 ### Security Research
 
 - **CNVD-2026-49483** · `XWIKI-25857` · `6.3`
+- ...
 
 ### Tools & Technologies
 <p>
